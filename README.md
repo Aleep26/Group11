@@ -1,7 +1,7 @@
 # CSF3023 K3 Group 11: Online Flight Booking System
 
-**Session:** 2026/2027 (Sem 1)
-**Programme:** BACHELOR OF COMPUTER SCIENCE (SOFTWARE ENGINEERING)
+**Session:** 2026/2027 (Sem 1) | 
+**Programme:** BACHELOR OF COMPUTER SCIENCE (SOFTWARE ENGINEERING) | 
 **Lecturer:** DR AHMAD MUHAIMIN BIN ISMAIL
 
 ## Team Members and Roles
