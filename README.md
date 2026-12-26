@@ -7,9 +7,9 @@
 ## Team Members and Roles
 | Name | Matric No. | GitHub username | Role |
 | :--- | :--- | :--- | :--- |
-| MUHAMMAD MURSYID BIN MOHD MARZUKI | S80417 | usyez114 | Requirements, formatting |
-| MUHAMMAD AMIN BIN MOHD REDUAN | S79087 | Aminggggg | pseudocode, compilation |
-| MUHAMMAD ALIF NAUFAL BIN CHE MOKHTAR | S78921 | Aleep26 | Introduction, Flowcharts |
+| MUHAMMAD MURSYID BIN MOHD MARZUKI | S80417 | usyez114 | Requirements, pseudocode |
+| MUHAMMAD AMIN BIN MOHD REDUAN | S79087 | Aminggggg | Flowchart, compilation |
+| MUHAMMAD ALIF NAUFAL BIN CHE MOKHTAR | S78921 | Aleep26 | Introduction, formatting |
 
 ## Folder Guide
 * `/INTRODUCTION` – system background and purpose
