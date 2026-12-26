@@ -14,3 +14,5 @@ This assignment models the logic of five functional requirements. It does not im
 The main user is a passenger. The system works with flight records (origin, destination, date, time, price and remaining seats), passenger records, payment records, and booking or e-ticket records.
 
 The scope of this project is a one-way booking for one flight. Return trips, seat maps, user login and loyalty programs are outside the scope so that each functional requirement can be shown clearly. The five requirements follow the normal order of a booking: search, select flight, passenger details, payment, then issue e-ticket.
+
+test
