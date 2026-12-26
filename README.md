@@ -12,8 +12,8 @@
 | MUHAMMAD ALIF NAUFAL BIN CHE MOKHTAR | S78921 | Aleep26 | Introduction, Flowcharts |
 
 ## Folder Guide
-* `/introduction` – system background and purpose
-* `/requirements` – five functional requirements
-* `/flowcharts` – one per requirement
-* `/pseudocode` – one per requirement
-* `/report` – final PDF report
+* `/INTRODUCTION` – system background and purpose
+* `/REQUIREMENTS` – five functional requirements
+* `/FLOWCHARTS` – one per requirement
+* `/PSEUDOCODE` – one per requirement
+* `/REPORT` – final PDF report
